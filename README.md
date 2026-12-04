@@ -20,5 +20,6 @@ Este repositorio contiene scripts y ejercicios practicos de **SQL** orientados a
 - Modificar y eliminar registros de forma segura.
 
 
+<img width="407" height="107" alt="image" src="https://github.com/user-attachments/assets/6c9253b0-8a17-4cd0-bff7-94bf1fe25b0f" />
 
 
