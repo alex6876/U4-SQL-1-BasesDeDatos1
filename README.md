@@ -19,6 +19,6 @@ Este repositorio contiene scripts y ejercicios practicos de **SQL** orientados a
 - Insertar nuevos registros manteniendo la integridad de los datos.
 - Modificar y eliminar registros de forma segura.
 
-<img width="2048" height="7860" alt="carbon" src="https://github.com/user-attachments/assets/b71a0340-0e7d-452d-98dc-d6b21d2fd691" />
+
 
 
